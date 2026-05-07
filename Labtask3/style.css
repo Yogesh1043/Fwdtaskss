@@ -1,0 +1,207 @@
+
+
+body{
+
+    background-color:lightgray;
+
+    font-family:Arial;
+
+    margin:0;
+
+}
+
+#header{
+
+    background-color:black;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+
+
+li{
+
+    display:inline;
+
+    margin:15px;
+
+}
+
+
+
+a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+a:hover{
+
+    color:yellow;
+
+}
+
+
+
+#about{
+
+    background-color:white;
+
+    margin:20px;
+
+    padding:20px;
+
+}
+
+
+
+#about img{
+
+    border:3px solid black;
+
+    border-radius:20px;
+
+}
+
+
+#skills{
+
+    background-color:lightblue;
+
+    margin:20px;
+
+    padding:20px;
+
+}
+
+
+
+.skill-box{
+
+    display:inline-block;
+
+    background-color:white;
+
+    border:2px solid black;
+
+    padding:10px;
+
+    margin:10px;
+
+}
+
+
+
+#projects{
+
+    background-color:white;
+
+    margin:20px;
+
+    padding:20px;
+
+}
+
+
+
+.project{
+
+    border:2px solid black;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.project:hover{
+
+    background-color:lightyellow;
+
+}
+
+
+#contact{
+
+    background-color:lightgreen;
+
+    margin:20px;
+
+    padding:20px;
+
+}
+
+
+
+input, textarea{
+
+    padding:10px;
+
+    border:1px solid black;
+
+}
+
+
+
+input[type="submit"]{
+
+    background-color:black;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+}
+
+
+
+input[type="submit"]:hover{
+
+    background-color:red;
+
+}
+
+
+#footer{
+
+    background-color:black;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+
+#footer a{
+
+    margin:10px;
+
+}

@@ -1,0 +1,89 @@
+body{
+
+    font-family:Arial;
+
+    background-color:lightgray;
+
+}
+
+
+
+.container{
+
+    width:400px;
+
+    background-color:white;
+
+    margin:auto;
+
+    margin-top:50px;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+
+
+input{
+
+    width:70%;
+
+    padding:10px;
+
+}
+
+
+
+
+button{
+
+    padding:10px;
+
+    cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+    background-color:black;
+
+    color:white;
+
+}
+
+
+
+
+li{
+
+    background-color:#f1f1f1;
+
+    margin-top:10px;
+
+    padding:10px;
+
+    list-style:none;
+
+}
+
+
+
+.completed{
+
+    text-decoration:line-through;
+
+    opacity:0.5;
+
+}
+
+
+
+.filters{
+
+    margin-top:20px;
+
+}
